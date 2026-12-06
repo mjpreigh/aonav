@@ -44,7 +44,7 @@ fn load_chosen_solutions(path: &PathBuf) -> ChosenSolutions {
     serde_json::from_str(&json_string).unwrap()
 }
 
-fn load_ao(path: &PathBuf) -> ao::Graph {
+pub fn load_ao(path: &PathBuf) -> ao::Graph {
     let json_string = std::fs::read_to_string(path).unwrap();
     let jgf_data: jgf::Data = serde_json::from_str(&json_string).unwrap();
 

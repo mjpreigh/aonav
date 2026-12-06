@@ -6,5 +6,5 @@ mod benchmark;
 mod drivers;
 mod min_ones;
 mod model_count;
-mod partition_navigation;
-mod util;
+pub mod partition_navigation;
+pub mod util;
